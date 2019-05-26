@@ -18,6 +18,4 @@ roslaunch success_baxter_camera_calibration calibrate.launch camera:=left_hand_c
 
 Print the board named *''* present in this repository on an 11x17 inches sheet paper. The checkerboard pattern was 4x4 with square size set to 0.054m. 
 
-```
-
 **Important Note**: Calibrating the baxter head camera requires a much larger board than the one available in this repository or else it is very difficult to calibrate it. I used the left-hand camera instead. 
