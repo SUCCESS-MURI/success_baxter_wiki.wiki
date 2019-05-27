@@ -23,6 +23,12 @@ alias baxteron='bash ~/baxter/ros_ws/baxter_dev/baxter.sh b2'
 alias workdir='cd ~/baxter/ros_ws/baxter_dev'
 ```
 
+Also assume that a python venv is set for all python package installations - 
+
+```
+source ~/muri_env/bin/activate
+```
+
 The general steps to get everything rolling in a new terminal window - **workdir, baxteron, roson**.
 
 
