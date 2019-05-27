@@ -1,6 +1,6 @@
 # Setting Up Kinect v2 on Ubuntu
 
-To run Kinect v2 on Ubuntu we need freenect2 i.e. libfreenect2 and also pylibfreenect2 to use it in python. The instructions to install libfreenect2 can be found here - [link](https://github.com/OpenKinect/libfreenect2/blob/master/README.md#linux). The commands to be followed after cloning the repository are as follows - 
+To run Kinect v2 on Ubuntu we need freenect2 i.e. libfreenect2 to provide the kinect driver interface and pylibfreenect2 to use it in python. The instructions to install libfreenect2 can be found here - [link](https://github.com/OpenKinect/libfreenect2/blob/master/README.md#linux). The commands to be followed after cloning the repository are as follows - 
 
 ```
 cd libfreenect2
@@ -17,7 +17,7 @@ Additionally, there maybe some issues in finding the compiled libraries after th
 export LD_LIBRARY_PATH=~/freenect2/lib:$LD_LIBRARY_PATH
 ```
 
-Alternatively, the .so files present in *~/freenect2/lib* can be copied to */usr/local/lib*. Similarly the libfreenect2 folder in *~/freenect2/include/* can be copied to */usr/local/include*. 
+Alternatively, the .so files present in *~/freenect2/lib* can be copied to */usr/local/lib*. Similarly, the libfreenect2 folder in *~/freenect2/include/* can be copied to */usr/local/include*. 
 
 A test script to detect an aruco board using a kinect is available in this repository as *test_aruco_kinect.py*. This will require opencv and pylibfreenect2 -
 
