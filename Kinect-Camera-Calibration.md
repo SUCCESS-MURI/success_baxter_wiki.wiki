@@ -8,13 +8,13 @@ make -j4
 make install
 ```
 
-Additionally, there maybe some issues in finding the compiled libraries after the build. Making sure that they are sourced correctly and available in the environment will solve the issue. In my case I add the following to the *~/.bashrc* - 
+Additionally, there maybe some issues in finding the compiled libraries after the build if there is some discrepancy in the steps. Making sure that they are sourced correctly and available in the environment will solve the issue. In my case I add the following to the *~/.bashrc* - 
 
 ```
-export LD_LIBRARY_PATH=~/libfreenet2/build/lib:$LD_LIBRARY_PATH
+export LD_LIBRARY_PATH=~/freenect2/lib:$LD_LIBRARY_PATH
 ```
 
-Alternatively, the .so files present in *~/libfreenect2/build/lib* can be copied to */usr/local/lib*. Similarly the libfreenect2 folder in *~/libfreenect2/include/* can be copied to */usr/local/include*. 
+Alternatively, the .so files present in *~/freenect2/lib* can be copied to */usr/local/lib*. Similarly the libfreenect2 folder in *~/freenect2/include/* can be copied to */usr/local/include*. 
 
 A test script to detect an aruco board using a kinect is available in this repository as *test_aruco_kinect.py*. This will require opencv and pylibfreenect2 -
 
