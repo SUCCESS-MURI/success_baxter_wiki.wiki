@@ -18,4 +18,10 @@ roslaunch success_baxter_camera_calibration calibrate.launch camera:=left_hand_c
 
 Print the board named *''* present in this repository on an 11x17 inches sheet paper. The checkerboard pattern was 4x4 with square size set to 0.054m. 
 
+The generated configuration file needs to published in a certain format on a specific baxter camera_info topic. There is no other explicit way. The repository linked above also has a publishing code - 
+
+```
+roslaunch success_baxter_camera_calibration cam_info_pub.launch pub_topic:="/cameras/left_hand_camera/camera_info" file_path:=<config file path>
+```
+
 **Important Note**: Calibrating the baxter head camera requires a much larger board than the one available in this repository or else it is very difficult to calibrate it. I used the left-hand camera instead. 
