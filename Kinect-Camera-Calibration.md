@@ -29,7 +29,7 @@ python3 test_aruco_kinect.py
 
 ``` 
 
-The board present in this repository '' can be printed on a 11x17 inch sheet. 
+The board present in this repository 'board_aruco_57_66_1000.png' can be printed on a 11x17 inch sheet. The dictionary used is 6x6_1000.
 
 **Other Issues**:
 
