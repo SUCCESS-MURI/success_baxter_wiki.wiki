@@ -38,7 +38,7 @@ The board present in this repository '' can be printed on a 11x17 inch sheet.
 
 # Calibrating Kinect - Intrinsic Parameters
 
-To calibrate the kinect camera, print the board present in this repository '' on an A4 size sheet. We use code from the repository [IAI_Kinect](https://github.com/SUCCESS-MURI/iai_kinect2) for integrating kinect to the ros framework using *[kinect2_bridge](https://github.com/SUCCESS-MURI/iai_kinect2/tree/master/kinect2_bridge)* and calibrate the camera using *[kinect2_calibration](https://github.com/SUCCESS-MURI/iai_kinect2/tree/master/kinect2_calibration)*.
+To calibrate the kinect camera, print the board present in this repository 'chess5x7x0.03.pdf' on an A4 size sheet. We use code from the repository [IAI_Kinect](https://github.com/SUCCESS-MURI/iai_kinect2) for integrating kinect to the ros framework using *[kinect2_bridge](https://github.com/SUCCESS-MURI/iai_kinect2/tree/master/kinect2_bridge)* and calibrate the camera using *[kinect2_calibration](https://github.com/SUCCESS-MURI/iai_kinect2/tree/master/kinect2_calibration)*.
 
 ```
 rosrun kinect2_bridge kinect2_bridge _fps_limit:=2
