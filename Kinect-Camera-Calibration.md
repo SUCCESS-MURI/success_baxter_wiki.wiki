@@ -51,7 +51,7 @@ rosrun kinect2_calibration kinect2_calibration chess5x7x0.03 record sync
 rosrun kinect2_calibration kinect2_calibration chess5x7x0.03 calibrate sync
 rosrun kinect2_calibration kinect2_calibration chess5x7x0.03 calibrate depth
 roscd kinect2_bridge/data
-mkdir 503308242542
+mkdir 503308242542 # this is the device id of the kinect which can be found on running the kinect bridge or protonect
 cp ~/kinect_cal_data/*.yaml .
 cd 503308242542/
 cp ~/kinect_cal_data/calib_*.yaml .
