@@ -2,7 +2,7 @@ This wiki is meant to condense some notes on specific Baxter quirks and pointers
 
 - [Calibrating Baxter Cameras](https://github.com/SUCCESS-MURI/success_baxter_wiki/wiki/Baxter-Camera-Calibration)
 - [Calibrating a Kinect](https://github.com/SUCCESS-MURI/success_baxter_wiki/wiki/Kinect-Camera-Calibration)
-- Adding Kinect to Baxter and {computing + broadcasting} the static transform
+- [Adding Kinect to Baxter and {computing + broadcasting} the static transform](https://github.com/SUCCESS-MURI/success_baxter_wiki/wiki/Baxter-Kinect-Calibration) 
 - Setting up DOPE object detection
 - Running a basic pick-and-place task using MoveIt
 
