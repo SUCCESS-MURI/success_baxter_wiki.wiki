@@ -5,6 +5,7 @@ This wiki is meant to condense some notes on specific Baxter quirks and pointers
 - [Adding Kinect to Baxter and {computing + broadcasting} the static transform](https://github.com/SUCCESS-MURI/success_baxter_wiki/wiki/Baxter-Kinect-Calibration) 
 - Setting up DOPE object detection
 - Running a basic pick-and-place task using MoveIt
+- Recreating scene in V-REP to run simulations
 
 It is *assumed* that you have followed the lab baxter workspace setup protocol ([link](https://github.com/CMU-ARM/Lab-Wiki/wiki/Setting-up-Baxter-Environment)) and have your baxter workspace and environment set. As a reference, my workspace looks like the following - 
 
