@@ -109,7 +109,7 @@ rosrun tf tf_echo /reference/base /kinect2_link
 # Expected Output:
 
 At time 1557208373.500
-- Translation: [0.044 0.080 0.619]
+- Translation: [0.118 -0.135 0.903]
 - Rotation: in Quaternion [-0.017, 0.524, -0.002, 0.852]
             in RPY (radian) [-0.067, 1.103, -0.045]
             in RPY (degree) [-3.864, 63.181, -2.591]
@@ -119,11 +119,11 @@ At time 1557208373.500
 # Publishing The Static Transform
 Use the script provided in this repository 'correct_kinect_transform' to generate the static transform publishing command as follows - 
 ```
-python correct_kinect_transform.py --trans 0.044 0.080 0.619 --euler -0.067 1.103 -0.045
+python correct_kinect_transform.py --trans 0.118 -0.135 0.903 --euler -0.067 1.103 -0.045
 
 # Expected Output:
 There you go -
-rosrun tf static_transform_publisher 0.044 0.08 0.619 1.63779632679 3.18659265359 0.467796326795 /reference/base /kinect2_link 10
+rosrun tf static_transform_publisher 0.118 -0.135 0.903 1.63779632679 3.18659265359 0.467796326795 /reference/base /kinect2_link 10
 ```
 
 Just copy paste the output in a new terminal and you will be publishing the required transform at a frequency of 10 Hz. 
