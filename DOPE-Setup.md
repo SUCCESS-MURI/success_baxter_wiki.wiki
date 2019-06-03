@@ -1,2 +1,6 @@
-# Helpful Links
- - https://medium.com/@beta_b0t/how-to-setup-ros-with-python-3-44a69ca36674
+**Note: ** This code requires access to at-least a 4GB free GPU.
+![pose](https://raw.githubusercontent.com/SUCCESS-MURI/success_baxter_wiki/master/pose.png)
+
+
+## Debugging With rviz
+![dopepose](https://raw.githubusercontent.com/SUCCESS-MURI/success_baxter_wiki/master/dopepose.png)
