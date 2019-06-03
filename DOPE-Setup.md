@@ -1,4 +1,4 @@
-**Note: ** This code requires access to at-least a 4GB free GPU.
+**Note:** This code requires access to at least a 4GB free GPU.
 ![pose](https://raw.githubusercontent.com/SUCCESS-MURI/success_baxter_wiki/master/pose.png)
 
 
