@@ -24,7 +24,7 @@ rostopic echo /ar_pose_marker
 ```
 
 ```
-rosrun tf static_transform_publisher 0.118 -0.135 0.903 1.63779632679 3.18659265359 0.467796326795 /reference/base /kinect2_link 10
+rosrun tf static_transform_publisher 0.224 -0.154 1.002 1.50179632679 3.08059265359 0.451796326795 /reference/base /kinect2_link 10
 ```
 
 
