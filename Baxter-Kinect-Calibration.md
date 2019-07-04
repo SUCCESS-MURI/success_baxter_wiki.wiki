@@ -123,7 +123,7 @@ python correct_kinect_transform.py --trans 0.118 -0.135 0.903 --euler -0.067 1.1
 
 # Expected Output:
 There you go -
-rosrun tf static_transform_publisher 0.118 -0.135 0.903 1.63779632679 3.18659265359 0.467796326795 /reference/base /kinect2_link 10
+rosrun tf static_transform_publisher 0.224 -0.154 1.002 1.50179632679 3.08059265359 0.451796326795 /reference/base /kinect2_link 10
 ```
 
 Just copy paste the output in a new terminal and you will be publishing the required transform at a frequency of 10 Hz. 
