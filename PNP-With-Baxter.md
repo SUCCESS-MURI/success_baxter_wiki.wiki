@@ -1,3 +1,10 @@
+This repository explains the code for running a basic table clearing task. Here the objects are marked by aruco markers. This can be used as a template code for including moveit in your code base, visualizing objects and the table in the scene using rviz and creating plans. The external setup should look like the following - 
+
+
+![baxter setup](https://raw.githubusercontent.com/SUCCESS-MURI/success_baxter_wiki/master/baxterpnp.jpg) 
+
+
+ 
 ```
 roslaunch ik move_group.launch 
 roslaunch baxter_moveit_config baxter_grippers.launch 
