@@ -22,3 +22,4 @@ rosrun tf static_transform_publisher 0.224 -0.154 1.002 1.50179632679 3.08059265
 roslaunch run_baxter.launch 
 ```
 
+## Demonstration
