@@ -102,31 +102,12 @@ Make sure that the launch file has the correct topics listed in the arguments. I
 <arg name="calibration_bundle" default="$(find baxter_kinect_calibration)/bundles/table_8_9_10.xml" />
 ```
 
-To view this transform run the following command in a new terminal - 
+# Viewing and Publishing the Static Transform
+To view the resulting commands for rosrun and roslaunch for the transform between the base frame and kinect frame, run:
 ```
-rosrun tf tf_echo /reference/base /kinect2_link
-
-# Expected Output:
-
-At time 1557208373.500
-- Translation: [0.118 -0.135 0.903]
-- Rotation: in Quaternion [-0.017, 0.524, -0.002, 0.852]
-            in RPY (radian) [-0.067, 1.103, -0.045]
-            in RPY (degree) [-3.864, 63.181, -2.591]
-
+rosrun success_baxter_wiki correct_kinect_transform.py <base_frame> <kinect_frame>
 ```
-
-# Publishing The Static Transform
-Use the script provided in this repository 'correct_kinect_transform' to generate the static transform publishing command as follows - 
-```
-python correct_kinect_transform.py --trans 0.118 -0.135 0.903 --euler -0.067 1.103 -0.045
-
-# Expected Output:
-There you go -
-rosrun tf static_transform_publisher 0.224 -0.154 1.002 1.50179632679 3.08059265359 0.451796326795 /reference/base /kinect2_link 10
-```
-
-Just copy paste the output in a new terminal and you will be publishing the required transform at a frequency of 10 Hz. 
+This node also gives the option of running the transform automatically.
 
 # RViz For Debugging
 Run rviz - 
