@@ -7,19 +7,15 @@ The external setup should look like the following -
 
 ![baxter setup](https://raw.githubusercontent.com/SUCCESS-MURI/success_baxter_wiki/master/baxterpnp.jpg) 
 
-## Start Kinect Stream
+## Usage
+***Note***: You must add the kinect frame static transform obtained from earlier calibration to `kinect.launch` within the repo in order for PnP to work.
+
+After attaching the Apriltags (there is a file containing tags in the repo) to objects and placing the objects in view of the kinect, launch the apriltag detection pipeline:
 ```
- roslaunch kinect2_bridge kinect2_bridge.launch
+roslaunch success_baxter_pnp tag_detect.launch
 ```
 
-## Add Kinect To Baxter
+Then, to pick and place, run:
 ```
-rosrun tf static_transform_publisher 0.224 -0.154 1.002 1.50179632679 3.08059265359 0.451796326795 /reference/base /kinect2_link 10
+rosrun success_baxter_pnp pick_up_tag.py
 ```
-
-## Run The Pick And Place Task
-```
-roslaunch run_baxter.launch 
-```
-
-## Demonstration
